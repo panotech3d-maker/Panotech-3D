@@ -1,0 +1,13 @@
+{
+  "name": "PANOTECH 3D",
+  "short_name": "PANOTECH 3D",
+  "description": "360° virtual tours and Google Business virtual tours in Ahmedabad.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1f3c",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
