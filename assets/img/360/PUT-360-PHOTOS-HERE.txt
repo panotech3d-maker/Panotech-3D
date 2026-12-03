@@ -1,0 +1,18 @@
+360° sample photos for the Industries page showcase
+====================================================
+
+Upload 360° photos (equirectangular JPG, 2:1, for example 4096 x 2048) into THIS folder
+with exactly these file names. Each one appears on the Industries page by itself,
+marked "Sample view · AI". Nothing else needs to change.
+
+restaurant.jpg
+hotel-room.jpg
+corporate-office.jpg
+manufacturing-plant.jpg
+shipyard.jpg
+warehouse.jpg
+hospital.jpg
+school-campus.jpg
+construction-site.jpg
+
+Prompts for each photo are in AI-360-PROMPTS.md.
