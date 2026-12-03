@@ -858,6 +858,25 @@ a.industry:hover .industry-more .icon { transform: translateX(4px); }
   .tab-group-label { text-align: left; }
 }
 
+/* ---------- Rotating 3D industry models ---------- */
+.model-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 40; }
+.model-stage {
+  position: relative; display: grid; place-items: center; height: 150px; margin: 0 0 16px;
+  border-radius: 14px; border: 1px solid var(--line); overflow: hidden;
+  background: radial-gradient(120% 95% at 50% 112%, #d8e6f5 0%, #eef4fa 52%, #ffffff 100%);
+  touch-action: pan-y; cursor: grab; -webkit-user-select: none; user-select: none; -webkit-user-drag: none;
+}
+.model-stage:active { cursor: grabbing; }
+.model-stage.lg { height: 210px; margin: 0; }
+.model-stage .icon-tile { margin: 0; transition: opacity .3s; }
+.model-stage.is-3d .icon-tile { opacity: 0; }
+.model-badge {
+  position: absolute; left: 10px; top: 10px; display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .92); border: 1px solid var(--line);
+  font-size: .68rem; font-weight: 800; letter-spacing: .04em; color: var(--blue-700); white-space: nowrap; z-index: 45;
+}
+.model-badge .icon { width: 13px; height: 13px; }
+
 /* ---------- Scroll reveal ---------- */
 .js [data-reveal] {
   opacity: 0; transform: translateY(20px);
