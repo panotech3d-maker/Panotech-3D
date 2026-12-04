@@ -696,6 +696,8 @@ a.contact-card:hover { border-color: rgba(31, 111, 214, .4); box-shadow: var(--s
 .footer-contact .icon { width: 18px; height: 18px; margin-top: 3px; color: var(--blue-400); }
 .footer-contact a { color: #d5e0ee; font-weight: 600; transition: color .2s; word-break: break-word; }
 .footer-contact a:hover { color: #fff; }
+.icon-yt { color: #ff0033; }
+.footer-contact .icon-yt { color: #ff4e45; }
 .footer-bottom {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
   margin-top: 56px; padding-top: 24px; padding-right: 88px; border-top: 1px solid rgba(255, 255, 255, .08); font-size: .88rem;
